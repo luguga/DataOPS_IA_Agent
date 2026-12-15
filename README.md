@@ -1,8 +1,8 @@
 # 🤖 DataOps AI Agent — Triagem e Diagnóstico Automático de Pipelines
 
-[![Python](https://shields.io)](https://python.org)
-[![Databricks](https://shields.io)](#)
-[![LLM](https://shields.io)](#)
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-PySpark_&_Delta-FF3621?logo=databricks&logoColor=white)
+![LLM](https://img.shields.io/badge/GenAI-Gemini_&_Pydantic-8E75B2)
 
 Prova de Conceito (PoC) de um **Agente de IA aplicado à Engenharia de Dados (AIOps / DataOps)** projetado para automatizar a análise de falhas em pipelines de dados (Databricks Workflows, AWS Glue ou Step Functions).
 
