@@ -2,6 +2,7 @@ from pyspark.sql import SparkSession
 from pyspark.sql.functions import udf, col
 from pyspark.sql.types import StringType
 
+#cria o APP pipeline
 spark = SparkSession.builder.appName("PipelineVendasTeste").getOrCreate()
 
 # ARMADILHA 1 (FinOps / I/O): Leitura sem filtro de partição (full scan no S3)
