@@ -3,9 +3,9 @@ import subprocess
 from google import genai
 
 def obter_diff_pr() -> str:
-    # Compara o branch atual com a main
+    # Compara o branch atual com a master
     resultado = subprocess.run(
-        ["git", "diff", "origin/main...HEAD", "--", "*.py"],
+        ["git", "diff", "origin/master...HEAD", "--", "*.py"],
         capture_output=True,
         text=True,
         check=True
