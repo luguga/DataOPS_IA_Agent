@@ -45,7 +45,7 @@ Este projeto foi desenhado seguindo padrões de produção para uso corporativo 
 1. **Saídas Estruturadas (*Structured Outputs*):** Uso de `Pydantic` para garantir que a resposta da LLM siga rigorosamente um schema JSON validado, permitindo integração direta com APIs do Slack, Jira ou PagerDuty sem falhas de *parsing*.
 2. **Controle de Alucinação:** Configuração determinística (`temperature=0.1`) e instrução de sistema restrita ao contexto técnico de PySpark e Delta Lake.
 3. **Privacidade e Segurança (Zero PII):** O agente analisa exclusivamente **metadados de schema**, **código-fonte** e **logs de erro**, garantindo que nenhum dado sensível ou registro das tabelas seja enviado para APIs externas.
-4. **Eficiência de Custos (FinOps):** Prompts enxutos e uso de modelos rápidos/econômicos (`gemini-2.5-flash`), mantendo o custo de triagem próximo a zero mesmo em ambientes com alto volume de execuções.
+4. **Eficiência de Custos (FinOps):** Prompts enxutos e uso de modelos rápidos/econômicos (`gemini-3.5-flash-lite`), mantendo o custo de triagem próximo a zero mesmo em ambientes com alto volume de execuções.
 
 ---
 
